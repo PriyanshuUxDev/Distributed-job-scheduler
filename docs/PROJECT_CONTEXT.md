@@ -393,3 +393,4 @@ confirm GitHub repository creation/clone/initial commit, then complete
 Phase 0 requirements and design before writing application code.
 
 **Update this section after every meaningful milestone.**
+Day 6 done: Job entity, JobStatus/JobType enums, JobRepository, and tests passing against Docker MySQL.

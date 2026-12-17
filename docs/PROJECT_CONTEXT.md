@@ -394,3 +394,5 @@ Phase 0 requirements and design before writing application code.
 
 **Update this section after every meaningful milestone.**
 Day 6 done: Job entity, JobStatus/JobType enums, JobRepository, and tests passing against Docker MySQL.
+
+Day 7 done: SubmitJobRequest/JobResponse DTOs, validation rules, JobService.submit with tests. No REST endpoint yet.
